@@ -1,6 +1,5 @@
 RewriteEngine On
-RewriteBase /pt3/
-
+RewriteBase /users/a218815/pt3/
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 
